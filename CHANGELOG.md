@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.15.4
+- Wählst du bei den Lieblingssongs einen Song aus, startet jetzt genau dieser. Bisher konnte stattdessen der Song daneben oder der laufende von vorn beginnen.
+- Liegt im Karussell schon der vorige oder nächste Song vorn, starten ihn auch die Knöpfe für Zurück und Weiter.
+- Säule: Der senkrechte Songbalken lässt sich jetzt richtig nach oben und unten ziehen.
+
 ## 1.15.1
 - Das Programm wird jetzt kompakter ausgeliefert. Am Aussehen und an der Bedienung ändert sich nichts.
 

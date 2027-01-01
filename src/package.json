@@ -1,1 +1,1 @@
-{ "name": "spotify-widget", "productName": "Spotify Widget", "version": "1.15.1", "minElectron": 45, "updateRepo": "", "main": "boot.js", "private": true }
+{ "name": "spotify-widget", "productName": "Spotify Widget", "version": "1.15.4", "minElectron": 45, "updateRepo": "", "main": "boot.js", "private": true }
