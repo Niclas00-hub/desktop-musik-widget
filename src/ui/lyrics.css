@@ -1,0 +1,21 @@
+*{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden;background:none;user-select:none;cursor:default}
+body{font:600 38px/1.3 var(--font,"SW Figtree"),"SW Figtree","Segoe UI",sans-serif;color:var(--c,#fff)}
+.frame{position:absolute;inset:14px;border-radius:26px;box-shadow:inset 0 0 0 1px var(--fl,#ffffff2b);opacity:0;transition:opacity .28s}.frame::before{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--b,#0b0d14);opacity:var(--bo,.3)}.peek .frame{opacity:1}
+.hov .frame{opacity:1;-webkit-app-region:drag}.hov .stage{-webkit-app-region:drag}
+.stage{position:absolute;inset:0;transition:opacity .9s;-webkit-mask-image:linear-gradient(transparent 6%,#000 34%);mask-image:linear-gradient(transparent 6%,#000 34%)}
+.stage.still{opacity:0;transition:opacity 1.6s 6s}.stage.bye{opacity:0;transition:opacity .22s}.stage.new{animation:new .3s .2s backwards}@keyframes new{from{opacity:0}}
+.stage.open{-webkit-mask-image:none;mask-image:none}.stage.free{--m:linear-gradient(90deg,transparent 1%,#000 7%,#000 93%,transparent 99%),linear-gradient(transparent 1%,#000 10%,#000 91%,transparent 99%);-webkit-mask-image:var(--m);mask-image:var(--m);-webkit-mask-composite:source-in;mask-composite:intersect}
+.w{position:absolute;left:0;top:0;white-space:pre;line-height:1.1;opacity:0;will-change:transform,opacity;text-shadow:var(--sh)}
+.stage.credit{transform:perspective(620px) rotateX(38deg);transform-origin:50% 78%;--m:linear-gradient(transparent 2%,#000 46%);-webkit-mask-image:var(--m);mask-image:var(--m)}
+.w i,.w em,.w b{font:inherit;white-space:pre}.w i{display:inline-block}.w b{position:relative}.w em{position:absolute;left:0;top:0;opacity:0}.w u{position:absolute;inset:0;border-radius:.16em;background:var(--z);transform-origin:left}
+.w.abc{overflow:hidden;padding:.08em .06em .14em;text-shadow:none}.w.mark{text-shadow:none;padding:.02em .22em .06em}.w.echo em{color:#0000;-webkit-text-stroke:.03em var(--c,#fff);text-shadow:none}.w.glitch em{text-shadow:none;mix-blend-mode:screen}
+.w.neon{color:color-mix(in srgb,var(--z) 10%,#fff);text-shadow:0 0 .09em var(--z),0 0 .32em var(--z),0 0 .75em var(--z)}
+.w.fill{text-shadow:none}.w.fill b{padding:.1em 0;color:#0000;background-image:linear-gradient(90deg,var(--z) calc(var(--p,0%) - 6%),color-mix(in srgb,var(--c,#fff) 34%,#0000) calc(var(--p,0%) + 6%));-webkit-background-clip:text;background-clip:text}
+.w.relief b{padding:.1em 0;color:#0000;text-shadow:none;background-image:var(--g);-webkit-background-clip:text;background-clip:text;filter:var(--ds)}
+.bar{position:absolute;left:50%;top:22px;height:34px;transform:translate(-50%,-6px);display:flex;align-items:center;padding:0 5px 0 12px;border-radius:17px;background:#0c0e14e0;box-shadow:inset 0 0 0 1px #ffffff1f;color:#fff;font:600 13px/1 "SW Figtree","Segoe UI",sans-serif;opacity:0;pointer-events:none;transition:opacity .22s,transform .4s cubic-bezier(.22,1,.36,1)}
+.hov .bar{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.grip{display:grid;place-items:center;height:34px;padding-right:8px;-webkit-app-region:drag}.grip svg{width:16px;fill:#ffffff9c}
+.bar button{width:28px;height:28px;border:0;border-radius:14px;padding:0;background:none;color:#ffffffc4;display:grid;place-items:center;-webkit-app-region:no-drag;transition:background .2s,color .2s}.bar button:hover{background:#ffffff22;color:#fff}.bar button:active{background:#ffffff38}
+.bar button svg,.size svg{width:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.bar output{min-width:50px;text-align:center;font-variant-numeric:tabular-nums}.bar i{width:1px;height:16px;background:#ffffff26;margin:0 5px}
+.size{position:absolute;right:20px;bottom:20px;width:26px;height:26px;display:grid;place-items:center;color:#ffffffb0;opacity:0;cursor:nwse-resize;transition:opacity .22s}.hov .size{opacity:1;-webkit-app-region:no-drag}.size:hover{color:#fff}
+.demo .bar,.demo .frame,.demo .size{display:none}

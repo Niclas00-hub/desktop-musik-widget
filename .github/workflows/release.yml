@@ -1,0 +1,28 @@
+# Erstellt automatisch ein Release, sobald in src/package.json eine neue Versionsnummer steht
+name: Release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Neue Version?
+        id: v
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          V=$(node -p "JSON.parse(require('fs').readFileSync('src/package.json')).version")
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+          if gh release view "v$V" >/dev/null 2>&1; then echo "neu=nein" >> "$GITHUB_OUTPUT"; else echo "neu=ja" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.v.outputs.neu == 'ja'
+        run: npm install --no-audit --no-fund && npm run build
+      - if: steps.v.outputs.neu == 'ja'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release create "v${{ steps.v.outputs.version }}" dist/Spotify-Widget-Windows.zip dist/widget-update.json.gz --title "Version ${{ steps.v.outputs.version }}" --notes-file dist/notes.md --target "$GITHUB_SHA"

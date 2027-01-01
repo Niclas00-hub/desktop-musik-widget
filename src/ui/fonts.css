@@ -1,0 +1,10 @@
+@font-face{font-family:"SW Figtree";src:url("fonts/figtree.woff2") format("woff2");font-weight:300 900}
+@font-face{font-family:"SW Doto";src:url("fonts/doto.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"SW Bricolage";src:url("fonts/bricolage.woff2") format("woff2");font-weight:200 800;font-stretch:75% 100%}
+@font-face{font-family:"SW Nunito";src:url("fonts/nunito.woff2") format("woff2");font-weight:200 1000}
+@font-face{font-family:"SW Grotesk";src:url("fonts/space-grotesk.woff2") format("woff2");font-weight:300 700;size-adjust:97%}
+@font-face{font-family:"SW Mono";src:url("fonts/jetbrains-mono.woff2") format("woff2");font-weight:100 800;size-adjust:91%}
+@font-face{font-family:"SW Playfair";src:url("fonts/playfair-display.woff2") format("woff2");font-weight:400 900}
+@font-face{font-family:"SW Oswald";src:url("fonts/oswald.woff2") format("woff2");font-weight:200 700;size-adjust:98%;ascent-override:100%;descent-override:26%}
+@font-face{font-family:"SW Lora";src:url("fonts/lora.woff2") format("woff2");font-weight:400 700;size-adjust:98%}
+@font-face{font-family:"SW Caveat";src:url("fonts/caveat.woff2") format("woff2");font-weight:400 700;size-adjust:122%;ascent-override:80%;descent-override:24%}

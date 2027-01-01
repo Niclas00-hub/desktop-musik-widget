@@ -1,0 +1,4 @@
+node_modules/
+dist/
+electron-*.zip
+client-id.txt

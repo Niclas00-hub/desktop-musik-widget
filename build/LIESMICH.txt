@@ -1,0 +1,34 @@
+SPOTIFY WIDGET
+
+Start
+1. Den ganzen Ordner entpacken, z. B. nach Dokumente. Nicht direkt aus dem ZIP starten.
+2. "Spotify Widget.exe" starten. Die Datei ist nicht signiert, daher kann Windows warnen:
+   "Weitere Informationen" > "Trotzdem ausführen".
+3. Im Einstellungsfenster den Schritten unter "Verbindung" folgen.
+   Hast du den Ordner von einem Freund bekommen, reicht meist ein Klick auf "Mit Spotify
+   verbinden". Er muss dein Spotify-Konto vorher in seinem Dashboard eingetragen haben.
+
+Bedienung
+- Verschieben: am Griff mit den sechs Punkten ziehen, er erscheint beim Überfahren
+- Lautstärke: Regler neben dem Griff oder Mausrad darüber
+- Größe: Ecke unten rechts ziehen oder Regler in den Einstellungen
+- Scrollen: Mausrad über der Songliste oder der Cover-Leiste
+- Plus neben einem Song: zu den Lieblingssongs hinzufügen, noch einmal klicken entfernt ihn
+- Stil: Rechtsklick > Stil, oder in den Einstellungen
+- Rechtsklick auf das Widget oder das Symbol neben der Uhr: Menü, Einstellungen, Beenden
+
+Daten
+Einstellungen und die verschlüsselte Anmeldung liegen unter %APPDATA%\Spotify Widget.
+Das Programm spricht mit Spotify und fragt bei GitHub nach Updates. Ein Client Secret wird nie gebraucht.
+
+Entfernen
+"Mit Windows starten" ausschalten, Programm beenden, den Programmordner und
+%APPDATA%\Spotify Widget löschen.
+
+Update
+Das Widget meldet neue Versionen selbst. Installieren: Rechtsklick > Update installieren.
+Einstellungen und Anmeldung bleiben erhalten.
+
+Hinweis
+Das ganze Projekt ist "vibecoded", der Code wurde also komplett mit KI (Claude) erstellt.
+Benutzung auf eigene Gefahr. Es wird keine Haftung übernommen, soweit das gesetzlich zulässig ist.
